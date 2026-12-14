@@ -1,19 +1,21 @@
-# 👋 Hey, I’m Ruddra!
+# Hey, I'm Ruddra Kantaria
 
-🚀 I’m a CS student @ **University of Waterloo** and a developer passionate about **changing the world through technology**. From building non-profit educational systems for people around the globe or exploring new technologies, especially working on Azure systems and LLMs, I’m always working on projects that make an impact.
+I'm a CS student @ **University of Waterloo** and I like coding. I've previously interned at **Amazon** and **BlueDot**, and I'm currently interning at **Essos**.
 
----
-
-## 💡 What I’m Working On Currently
-
-- 🎮 **[BlueDot's Epidemiology Pipeline](https://github.com/KRuddra)** — Interning at BlueDot where I am creating a data pipeline for disease research! 
-- 🏥 **[Clarity](https://github.com/KRuddra/clarity)** — Building an AI tool that removes all the complicated error messages directly from your console and simplifies them into one!
+I'm looking for **Summer 2027** internship opportunities, so feel free to reach out.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Currently Working On
 
-**[Langauges]**
+- **Machine Learning**: Building a strong foundation in ML, from the underlying math to training and evaluating models.
+- **CRM for Plumbing Companies**: Developing a CRM tailored to plumbing businesses to help them manage customers, jobs, and day-to-day operations.
+
+---
+
+## Tech Stack
+
+**Languages**
 
 ![Java](https://img.shields.io/badge/-Java-007396?logo=openjdk&logoColor=white&style=for-the-badge)
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
@@ -25,7 +27,7 @@
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge)
 ![Racket](https://img.shields.io/badge/-Racket-9F1D20?logo=racket&logoColor=white&style=for-the-badge)
 
-**[Technologies]**
+**Cloud, Tools & Databases**
 
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=for-the-badge)
 ![Microsoft Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoftazure&logoColor=white&style=for-the-badge)
@@ -34,7 +36,7 @@
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge)
 
-**[Frameworks & Libraries]**
+**Frameworks & Libraries**
 
 ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=for-the-badge)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge)
@@ -46,18 +48,18 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 ![Ruddra's GitHub Stats](https://github-readme-stats.vercel.app/api?username=KRuddra&show_icons=true&theme=vue)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KRuddra&layout=compact&theme=vue)
 
 ---
 
-## 🌍 Let's Connect
+## Connect
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruddra-kantaria/)
-[![Website](https://img.shields.io/badge/-Portfolio-black?style=for-the-badge&logo=firefox&logoColor=white)](https://ruddrakantaria.com/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruddra-kantaria/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ruddrakantaria.com/)
 
 ---
 
-> “Whatever good things we build end up building us.”
+> "Whatever good things we build end up building us."
