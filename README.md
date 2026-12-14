@@ -1,6 +1,6 @@
 # Hey, I'm Ruddra Kantaria
 
-I'm a CS student @ **University of Waterloo** and I like coding. I've previously interned at **Amazon** and **BlueDot**, and I'm currently interning at **Essos**.
+I'm a CS student @ **University of Waterloo** and I like coding. I've previously interned at **Amazon** and **BlueDot**, and I'm currently interning at **Essos** in NYC. 
 
 I'm looking for **Summer 2027** internship opportunities, so feel free to reach out.
 
@@ -8,7 +8,7 @@ I'm looking for **Summer 2027** internship opportunities, so feel free to reach 
 
 ## Currently Working On
 
-- **Machine Learning**: Building a strong foundation in ML, from the underlying math to training and evaluating models.
+- **Machine Learning**: Reading books.
 - **CRM for Plumbing Companies**: Developing a CRM tailored to plumbing businesses to help them manage customers, jobs, and day-to-day operations.
 
 ---
@@ -62,4 +62,4 @@ I'm looking for **Summer 2027** internship opportunities, so feel free to reach 
 
 ---
 
-> "Whatever good things we build end up building us."
+"Always rebuilding my website"
