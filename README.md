@@ -1,8 +1,11 @@
 # Hey, I'm Ruddra Kantaria
 
-I'm a CS student @ **University of Waterloo** and I like coding. I've previously interned at **Amazon** and **BlueDot**, and I'm currently interning at **Essos** in NYC. 
+I'm a CS student @ **University of Waterloo** and I like coding. I've previously interned at **Amazon** and **BlueDot**, and I'm currently interning at **Essos** in NYC.
 
 I'm looking for **Summer 2027** internship opportunities, so feel free to reach out.
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruddra-kantaria/)
+[![Resume](https://img.shields.io/badge/-Resume-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://www.ruddrakantaria.com/resume.pdf)
 
 ---
 
@@ -58,6 +61,7 @@ I'm looking for **Summer 2027** internship opportunities, so feel free to reach 
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruddra-kantaria/)
+[![Resume](https://img.shields.io/badge/-Resume-D14836?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://www.ruddrakantaria.com/resume.pdf)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ruddrakantaria.com/)
 
 ---
